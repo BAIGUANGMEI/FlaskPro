@@ -7,7 +7,7 @@ FlaskPro is a Flask skeleton project that provides a basic structure for buildin
 
 1. Clone the repository:
    ```bash
-   git clone
+   git clone https://github.com/BAIGUANGMEI/FlaskPro.git
    ```
 
 2. Pip install the required packages:
